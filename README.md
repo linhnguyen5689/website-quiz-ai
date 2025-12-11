@@ -6,8 +6,8 @@
 ## Installation
 1. Clone the Repository
    ```bash
-   git clone https://github.com/Khoa-CNTT/HTQDUDAV0495.git
-   cd HTQDUDAV0495
+   git clone https://github.com/linhnguyen5689/QuizAI
+   cd QuizAI
    ```
 
 2. Environment Variables
